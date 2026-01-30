@@ -1,0 +1,10 @@
+@if (error()) {
+  <h1 class="error">Products not found</h1>
+}
+@else {
+  <div class="product-grid">
+    @for (product of products(); track product._id) {
+      <app-product [product]="product" />
+    }
+  </div>
+}

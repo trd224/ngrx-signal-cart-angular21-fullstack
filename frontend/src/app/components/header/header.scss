@@ -1,0 +1,115 @@
+.app-header {
+  height: 64px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  font-family: Inter, Arial, sans-serif;
+
+  .header-left {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+
+    .logo {
+      font-size: 20px;
+      font-weight: 700;
+      color: #2563eb;
+      cursor: pointer;
+    }
+
+    .menu {
+      display: flex;
+      gap: 20px;
+
+      a {
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 500;
+        color: #0f172a;
+        position: relative;
+
+        &:hover {
+          color: #2563eb;
+        }
+
+        &::after {
+          content: '';
+          position: absolute;
+          left: 0;
+          bottom: -6px;
+          width: 0;
+          height: 2px;
+          background: #2563eb;
+          transition: width 0.3s ease;
+        }
+
+        &:hover::after {
+          width: 100%;
+        }
+      }
+    }
+  }
+
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    .user-email {
+      font-size: 14px;
+      color: #475569;
+    }
+
+    .cart {
+      position: relative;
+      cursor: pointer;
+
+      .cart-icon {
+        font-size: 22px;
+      }
+
+      .cart-count {
+        position: absolute;
+        top: -6px;
+        right: -10px;
+        background: #ef4444;
+        color: #ffffff;
+        font-size: 11px;
+        padding: 2px 6px;
+        border-radius: 999px;
+      }
+    }
+
+    .btn {
+      padding: 8px 14px;
+      border-radius: 6px;
+      border: none;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .login-btn {
+      background: #2563eb;
+      color: #ffffff;
+
+      &:hover {
+        background: #1e40af;
+      }
+    }
+
+    .logout-btn {
+      background: transparent;
+      color: #ef4444;
+      border: 1px solid #ef4444;
+
+      &:hover {
+        background: #fee2e2;
+      }
+    }
+  }
+}

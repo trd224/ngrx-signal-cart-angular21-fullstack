@@ -1,0 +1,5 @@
+@if(shouldShowError()){
+    @for(error of control().errors(); track error.kind){
+        <small style="color: red; font-size: 12px;">{{error.message}}</small>
+    }
+}

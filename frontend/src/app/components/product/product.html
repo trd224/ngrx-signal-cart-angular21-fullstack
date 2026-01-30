@@ -1,0 +1,49 @@
+<div class="product-card" [class.out-of-stock]="product().stock === 0">
+  <div class="image-wrapper">
+
+    @if (product().images?.length) {
+      <img
+        [src]="product().images[0]"
+        alt="{{ product().name }}"
+      />
+    } @else {
+      <img
+        src="assets/placeholder.png"
+        alt="No image"
+      />
+    }
+
+    @if (!product().isActive) {
+      <span class="badge">Inactive</span>
+    }
+
+    @if (product().stock === 0) {
+      <span class="badge stock">Out of stock</span>
+    }
+  </div>
+
+  <div class="content">
+    <span class="category">{{ product().category }}</span>
+
+    <h3 class="title">{{ product().name }}</h3>
+
+    @if (product().description) {
+      <p class="description">
+        {{ product().description }}
+      </p>
+    }
+
+    <div class="footer">
+      <div class="price">
+        ₹{{ product().price | number:'1.0-0' }}
+      </div>
+
+      <button
+        class="add-to-cart"
+        [disabled]="product().stock === 0"
+      >
+        Add to Cart
+      </button>
+    </div>
+  </div>
+</div>

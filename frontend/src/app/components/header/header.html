@@ -1,0 +1,38 @@
+<header class="app-header">
+  <div class="header-left">
+    <div class="logo">
+      <span>ShopEasy</span>
+    </div>
+
+    <nav class="menu">
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Orders</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+
+  <div class="header-right">
+    <!-- User email -->
+    <div class="user-email">
+      {{emailId()}}
+    </div>
+
+    <!-- Cart -->
+    <div class="cart">
+      <span class="cart-icon">🛒</span>
+      <span class="cart-count">3</span>
+    </div>
+
+    <!-- Auth buttons -->
+    <!-- Show Login when not logged in -->
+    <button class="btn login-btn">
+      Login
+    </button>
+
+    <!-- Show Logout when logged in -->
+    <!-- <button class="btn logout-btn">
+      Logout
+    </button> -->
+  </div>
+</header>
